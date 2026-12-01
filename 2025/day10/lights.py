@@ -32,8 +32,8 @@ def solve_machine(pattern, buttons):
         involved = [j for j, btn in enumerate(buttons) if i in btn]
         model += pulp.lpSum(x[j] for j in involved) - 2 * y[i] == target
 
-    model.solve(pulp.PULP_CBC_CMD(msg=False))
-
+    status = model.solve(pulp.PULP_CBC_CMD(msg=False))
+    print(pulp.LpStatus[status])
     chosen = [j for j in range(n_buttons) if pulp.value(x[j]) > 0.5]
     return len(chosen), chosen
 
