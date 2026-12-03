@@ -27,15 +27,16 @@ cost['b'] = 3
 cost['g'] = 4
 cost['y'] = 5
 cost['o'] = 6
+new_program = sorted(program[0], key=lambda x: cost[x])
+
+program = "".join(new_program)
 
 # program=['rybryb'] # rrbbyy - 32
 # program=['vrvbvg'] # rvvvbg - 31
 # program=['groovyyoyo'] # groovyyoyo - 55
 # program=['roygbvroygbvroygbv'] # 103
 
-new_program = sorted(program[0], key=lambda x: cost[x])
 
-program = "".join(new_program)
 
 print(program)
 
