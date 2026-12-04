@@ -12,7 +12,7 @@ lines2 = [[1 if char == "#" else 0 for char in line] for line in lines[:-1]]  # 
 arr = np.array(lines2)
 squares = 0
 for i in range(1, arr.shape[0]+1):
-    #generate "squares" with corners of 1s and the rest 0s
+    #generate "squares" with corners of 1s and the rest 0s (a mask for convolution)
     sq = np.zeros([i,i])
     sq[0,0] = 1
     sq[i-1,0] = 1
