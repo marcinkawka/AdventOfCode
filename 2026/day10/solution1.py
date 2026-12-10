@@ -18,4 +18,4 @@ visited=set()
 while True:
     #calculate h()+f(sąsiedzi)
     # wybierz best sąsiada i powtarzaj
-    
+    # licz manhatan distance
