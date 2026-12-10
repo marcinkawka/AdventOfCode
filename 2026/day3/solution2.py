@@ -13,7 +13,7 @@ arr = np.array(lines2)
 squares = 0
 for i in range(1, arr.shape[0]+1):
     #generate "squares" with corners of 1s and the rest 0s (a mask for convolution)
-    for j in range(i-1):
+    for j in range(i-1): #keep j=0 for part1 / loop for part2
         sq = np.zeros([i,i])
         sq[0,j] = 1
         sq[j,-1] = 1
